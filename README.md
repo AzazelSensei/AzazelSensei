@@ -97,11 +97,41 @@ Building scalable backend systems & cross-platform applications
 
 ### Open source
 
-Merged contributions I actually landed:
+#### Recently merged contributions
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/schultek/dart_mappable/pull/353"><img src="https://avatars.githubusercontent.com/u/13920539?v=4&amp;s=96" width="48" height="48" alt="dart_mappable icon" /><br /><strong>dart_mappable</strong></a><br />
+      <sub>Polymorphism docs for interfaces and mixins</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/DIGI-UW/OpenELIS-Global-2/pull/4390"><img src="https://avatars.githubusercontent.com/u/13139799?v=4&amp;s=96" width="48" height="48" alt="OpenELIS Global icon" /><br /><strong>OpenELIS Global</strong></a><br />
+      <sub>Choosing the right backend test base class</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/Decathlon/tzatziki/pull/901"><img src="https://avatars.githubusercontent.com/u/33066690?v=4&amp;s=96" width="48" height="48" alt="Tzatziki icon" /><br /><strong>Tzatziki</strong></a><br />
+      <sub>Kafka tombstone support in topic assertions</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/apache/sedona/pull/3392"><img src="https://avatars.githubusercontent.com/u/47359?v=4&amp;s=96" width="48" height="48" alt="Apache Sedona icon" /><br /><strong>Apache Sedona</strong></a><br />
+      <sub>Social preview metadata for the docs site</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary>Merged pull request archive</summary>
 
 <!-- oss-merged:start -->
 | Project | PR |
 |---|---|
+| [dart_mappable](https://github.com/schultek/dart_mappable) | [document implements and mixins for polymorphism #251](https://github.com/schultek/dart_mappable/pull/353) |
+| [OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [Document backend test patterns](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/4390) |
+| [tzatziki](https://github.com/Decathlon/tzatziki) | [Handle Kafka tombstone records in topic assertions #564](https://github.com/Decathlon/tzatziki/pull/901) |
+| [sedona](https://github.com/apache/sedona) | [[GH-1328] Add Open Graph and Twitter Card meta tags](https://github.com/apache/sedona/pull/3392) |
 | [SootUp](https://github.com/soot-oss/SootUp) | [compile example input with javac -g #915](https://github.com/soot-oss/SootUp/pull/1764) |
 | [hawkbit](https://github.com/eclipse-hawkbit/hawkbit) | [document DDI controller attribute length limits #1083](https://github.com/eclipse-hawkbit/hawkbit/pull/3341) |
 | [mage](https://github.com/magefree/mage) | [Fix NPE when creature type choice is missing #14392](https://github.com/magefree/mage/pull/16072) |
@@ -279,7 +309,10 @@ Merged contributions I actually landed:
 | [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | [stray article in Toggle Text App](https://github.com/freeCodeCamp/freeCodeCamp/pull/69486) |
 <!-- oss-merged:end -->
 
-Open pull requests:
+</details>
+
+<details>
+<summary>Open pull requests</summary>
 
 <!-- oss-open:start -->
 | Project | PR |
@@ -295,7 +328,6 @@ Open pull requests:
 | [maven-shade-plugin](https://github.com/apache/maven-shade-plugin) | [Write an empty relativePath on dependency-reduced-pom.xml](https://github.com/apache/maven-shade-plugin/pull/843) |
 | [polaris](https://github.com/apache/polaris) | [expand GCS production configuration for sysadmins](https://github.com/apache/polaris/pull/5432) |
 | [seatunnel](https://github.com/apache/seatunnel) | [[Fix][Zeta] Bound observability edge-override warning cache #12225](https://github.com/apache/seatunnel/pull/12226) |
-| [sedona](https://github.com/apache/sedona) | [[GH-1328] Add Open Graph and Twitter Card meta tags](https://github.com/apache/sedona/pull/3392) |
 | [docs](https://github.com/aws-amplify/docs) | [[amplify-libraries][Flutter] Document copyWithModelFieldValues for nu...](https://github.com/aws-amplify/docs/pull/8619) |
 | [oblivion](https://github.com/bepass-org/oblivion) | [how to share the proxy on the LAN #217](https://github.com/bepass-org/oblivion/pull/685) |
 | [mobile-app](https://github.com/CircuitVerse/mobile-app) | [show error widget when content fails to load #84](https://github.com/CircuitVerse/mobile-app/pull/651) |
@@ -304,10 +336,8 @@ Open pull requests:
 | [aibolit](https://github.com/cqfn/aibolit) | [#696: replace huge Java fixtures with inline examples](https://github.com/cqfn/aibolit/pull/1372) |
 | [cucumber-expressions](https://github.com/cucumber/cucumber-expressions) | [Document Python usage in the package README #311](https://github.com/cucumber/cucumber-expressions/pull/457) |
 | [native](https://github.com/dart-lang/native) | [[jnigen] Expose editable documentation on the visitor API #3496](https://github.com/dart-lang/native/pull/3602) |
-| [tzatziki](https://github.com/Decathlon/tzatziki) | [Handle Kafka tombstone records in topic assertions #564](https://github.com/Decathlon/tzatziki/pull/901) |
 | [deephaven-core](https://github.com/deephaven/deephaven-core) | [add Raises descriptions for autocomplete #6164](https://github.com/deephaven/deephaven-core/pull/8441) |
 | [docs](https://github.com/DependencyTrack/docs) | [Document default outbound hosts for firewalls (DependencyTrack/depend...](https://github.com/DependencyTrack/docs/pull/263) |
-| [OpenELIS-Global-2](https://github.com/DIGI-UW/OpenELIS-Global-2) | [Document backend test patterns](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/4390) |
 | [DSpace/DSpace](https://github.com/DSpace/DSpace) | [Fix haveNA to honor additional handle prefixes #11449](https://github.com/DSpace/DSpace/pull/13065) |
 | [ditto](https://github.com/eclipse-ditto/ditto) | [Document PUT create for connections #1746](https://github.com/eclipse-ditto/ditto/pull/2542) |
 | [glassfish](https://github.com/eclipse-ee4j/glassfish) | [update obsolete HK2 APIs in add-on guide #25008](https://github.com/eclipse-ee4j/glassfish/pull/26198) |
@@ -361,7 +391,6 @@ Open pull requests:
 | [robolectric/robolectric](https://github.com/robolectric/robolectric) | [Include post stack traces when tests fail with unexecuted runnables #...](https://github.com/robolectric/robolectric/pull/11479) |
 | [rstudio/rstudio](https://github.com/rstudio/rstudio) | [debugSource error when keep.source is FALSE #12375](https://github.com/rstudio/rstudio/pull/18686) |
 | [pgpverify-maven-plugin](https://github.com/s4u/pgpverify-maven-plugin) | [NPE when ProjectDependencyGraph is null #488](https://github.com/s4u/pgpverify-maven-plugin/pull/731) |
-| [dart_mappable](https://github.com/schultek/dart_mappable) | [document implements and mixins for polymorphism #251](https://github.com/schultek/dart_mappable/pull/353) |
 | [flutter-quill](https://github.com/singerdmx/flutter-quill) | [Fix crash when long-pressing text after removing a link #2271](https://github.com/singerdmx/flutter-quill/pull/2766) |
 | [logger](https://github.com/SourceHorizon/logger) | [add FileOutput date-based example #56](https://github.com/SourceHorizon/logger/pull/118) |
 | [spring-cloud-config](https://github.com/spring-cloud/spring-cloud-config) | [Clarify Vault client vs server authentication #1580](https://github.com/spring-cloud/spring-cloud-config/pull/3300) |
@@ -383,6 +412,8 @@ Open pull requests:
 | [graphql-flutter](https://github.com/zino-hofmann/graphql-flutter) | [cover custom websocket handshake headers #1026](https://github.com/zino-hofmann/graphql-flutter/pull/1534) |
 | [meshcore-open](https://github.com/zjs81/meshcore-open) | [add web client and self-host notes to README #325](https://github.com/zjs81/meshcore-open/pull/540) |
 <!-- oss-open:end -->
+
+</details>
 
 ---
 

@@ -130,185 +130,185 @@ Building scalable backend systems & cross-platform applications
 [Filter merged pull requests on GitHub](https://github.com/pulls?q=is%3Apr+author%3AAzazelSensei+is%3Amerged)
 
 ```text
-dart_mappable — document implements and mixins for polymorphism #251 — https://github.com/schultek/dart_mappable/pull/353
-OpenELIS-Global-2 — Document backend test patterns — https://github.com/DIGI-UW/OpenELIS-Global-2/pull/4390
-tzatziki — Handle Kafka tombstone records in topic assertions #564 — https://github.com/Decathlon/tzatziki/pull/901
-sedona — [GH-1328] Add Open Graph and Twitter Card meta tags — https://github.com/apache/sedona/pull/3392
-SootUp — compile example input with javac -g #915 — https://github.com/soot-oss/SootUp/pull/1764
-hawkbit — document DDI controller attribute length limits #1083 — https://github.com/eclipse-hawkbit/hawkbit/pull/3341
-mage — Fix NPE when creature type choice is missing #14392 — https://github.com/magefree/mage/pull/16072
-rdf4j — document gzip uploads on the Workbench add page — https://github.com/eclipse-rdf4j/rdf4j/pull/6002
-sedona — [GH-2426] Add a branded documentation 404 page — https://github.com/apache/sedona/pull/3385
-armeria — Document the OAuth 2.0 client #5636 — https://github.com/line/armeria/pull/6935
-sqlite-jdbc — fill documentation gaps — https://github.com/xerial/sqlite-jdbc/pull/1469
-github-checks-plugin — Document unique GitHub check names for monorepo jobs #275 — https://github.com/jenkinsci/github-checks-plugin/pull/544
-nexus — Jev partileri arasındaki gereksiz bekleme kaldırıldı — https://github.com/kalayciburak/nexus/pull/98
-nexus — Jev kuyruk kontrolleri ve belirsiz konu yönlendirmesi — https://github.com/kalayciburak/nexus/pull/97
-nexus — ortak konu sınıfları ve güvenli eski başlık eşlemeleri — https://github.com/kalayciburak/nexus/pull/96
-nexus — jev-key ile otomatik pilot desteği eklendi — https://github.com/kalayciburak/nexus/pull/95
-autogram — Fix --url usage example in printUsage #563 — https://github.com/slovensko-digital/autogram/pull/714
-jackson-modules-java8 — Document implicit UTC vs ZonedDateTime serialization #303 — https://github.com/FasterXML/jackson-modules-java8/pull/390
-j-lawyer-documentation — Document Backupmanager console start with versioned jar (jlawyerorg/j... — https://github.com/jlawyerorg/j-lawyer-documentation/pull/6
-nexus — Jev açılış yapılandırması eklendi — https://github.com/kalayciburak/nexus/pull/94
-spring-native — Add Spanish translation of the reference documentation #27 — https://github.com/mybatis/spring-native/pull/282
-nexus — Jev ile ölçümlü kuyruk denemesi — https://github.com/kalayciburak/nexus/pull/93
-hypersistence-utils — Fix multidimensional array query parameter binding #436 — https://github.com/vladmihalcea/hypersistence-utils/pull/867
-Linthra — add Linux screen-reader smoke checklist — https://github.com/TheZupZup/Linthra/pull/665
-PCAPdroid — Recommend movecert for the Magisk system CA #249 — https://github.com/emanuele-f/PCAPdroid/pull/902
-apicurio-registry — Remove unchecked generic varargs warning in unionOf #8905 — https://github.com/Apicurio/apicurio-registry/pull/9947
-buildfarm/buildfarm — Document server cache max-entries sizing — https://github.com/buildfarm/buildfarm/pull/2618
-docs — document Shorebird with long-running Android background processes (sh... — https://github.com/shorebirdtech/docs/pull/675
-openHAB — [hueemulation] Clarify untagged Items are still exposed by category — https://github.com/openhab/openhab-addons/pull/21705
-eventmesh-site — [ISSUE apache/eventmesh#4613] [Doc] Add Spring connector documentation — https://github.com/apache/eventmesh-site/pull/265
-fl_chart — Remove leftover axisTitleData from chart docs #1201 — https://github.com/imaNNeo/fl_chart/pull/2118
-flutter_cache_manager — Await store.putFile so cache info is persisted #492 — https://github.com/Baseflow/flutter_cache_manager/pull/518
-tools — [pubspec_parse] Add README usage examples #1807 — https://github.com/dart-lang/tools/pull/2582
-openHAB — [shelly] Add sidebar entries to documentation #21290 — https://github.com/openhab/openhab-addons/pull/21582
-openHAB — [lutron] Add sidebar entries to documentation #21290 — https://github.com/openhab/openhab-addons/pull/21579
-openHAB — [linky] Add sidebar entries to documentation #21290 — https://github.com/openhab/openhab-addons/pull/21578
-openHAB — [unifi] Add sidebar entries to documentation #21290 — https://github.com/openhab/openhab-addons/pull/21576
-app-finance — add integration tests to the quality gates chapter [#260] — https://github.com/lyskouski/app-finance/pull/648
-exist — [doc] Document recursive xmldb:create-collection() #3869 — https://github.com/eXist-db/exist/pull/6666
-frostwire/frostwire — [android] Show disk-full error when a cloud download cannot be moved... — https://github.com/frostwire/frostwire/pull/1299
-openHAB — [network] Align allowSystemPings docs with MainUI #20128 — https://github.com/openhab/openhab-addons/pull/21533
-Apache Gravitino — [#8309] docs: replace deprecated apt-key in how-to-build.md — https://github.com/apache/gravitino/pull/12706
-PMD — [doc] Fix #2527: restore CPD tiling article link — https://github.com/pmd/pmd/pull/6981
-logging-log4j2 — Honor spring.cloud.config.watch.enabled on Log4j2EventListener — https://github.com/apache/logging-log4j2/pull/4252
-picocli — [doc] Drop the dead hawkeye example — https://github.com/remkop/picocli/pull/2529
-maven-deploy-plugin — [MDEPLOY-315] Clarify deploy without a local distributionManagement — https://github.com/apache/maven-deploy-plugin/pull/690
-PMD — [java] Fix #6965: AbstractClassWithoutAnyMethod false positive on der... — https://github.com/pmd/pmd/pull/6972
-eventmesh-site — [ISSUE apache/eventmesh#4614] [Doc] Add Pulsar connector documentation — https://github.com/apache/eventmesh-site/pull/262
-eventmesh-site — [ISSUE apache/eventmesh#4615] [Doc] Add Prometheus connector document... — https://github.com/apache/eventmesh-site/pull/261
-gravitino — [#13041] fix(server): Add @ResponseMetered to JobOperations#cancelJob — https://github.com/apache/gravitino/pull/13046
-eventmesh-site — [ISSUE apache/eventmesh#4651] [Doc] Add WeChat connector documentation — https://github.com/apache/eventmesh-site/pull/259
-openhab-addons — [velbus] Show Thing properties in the full example #15896 — https://github.com/openhab/openhab-addons/pull/21611
-openrocket/openrocket — [#2813] Clarify git workflow, atomic commits, and GPG in CONTRIBUTING — https://github.com/openrocket/openrocket/pull/3310
-openhab-addons — [dmx] Document Color and Tunable White things #21085 — https://github.com/openhab/openhab-addons/pull/21603
-openhab-addons — [tesla] Link README to official Fleet API docs #15759 — https://github.com/openhab/openhab-addons/pull/21594
-openhab-addons — [smartthings] Add sidebar entries to documentation #21290 — https://github.com/openhab/openhab-addons/pull/21590
-docs — document Windows MSIX from a Shorebird release (shorebirdtech/shorebi... — https://github.com/shorebirdtech/docs/pull/674
-kroxylicious/kroxylicious — use clusterDefinitions instead of targetCluster #4277 — https://github.com/kroxylicious/kroxylicious/pull/4800
-zserio — add community links to the README — https://github.com/ndsev/zserio/pull/732
-webforj/webforj — use assertDoesNotThrow in component tests #1570 — https://github.com/webforj/webforj/pull/1588
-hiero-sdk-java — fix forMirrorNetwork javadoc param order — https://github.com/hiero-ledger/hiero-sdk-java/pull/2948
-kroxylicious/kroxylicious — accept bootstrapServerSelection on clusterDefinitions #4840 — https://github.com/kroxylicious/kroxylicious/pull/4891
-nexus — Pusula backend modülleri tek paket altında toplandı — https://github.com/kalayciburak/nexus/pull/92
-googleapis.dart — update googleapis_auth README for current Cloud Console #278 — https://github.com/google/googleapis.dart/pull/759
-dinosaur-exploder — return defaults after repairing malformed settings — https://github.com/jvondermarck/dinosaur-exploder/pull/487
-nexus — X girişi: sunucuda güvenli tarayıcı desteği — https://github.com/kalayciburak/nexus/pull/91
-java-client — clarify fingerPrint id is enrolled emulator id — https://github.com/appium/java-client/pull/2442
-testcontainers-spring-boot — compare this project with official Testcontainers #1224 — https://github.com/PlaytikaOSS/testcontainers-spring-boot/pull/3275
-nexus — hekim ve kurum değerlendirme modülü — https://github.com/kalayciburak/nexus/pull/85
-github-checks-plugin — Document which commit a GitHub check is published against #333 — https://github.com/jenkinsci/github-checks-plugin/pull/539
-pinot — add RELEASE_POLICY.md #11642 — https://github.com/apache/pinot/pull/19451
-flow — note refreshAll after TreeData mutations #19327 — https://github.com/vaadin/flow/pull/25606
-flutter-maplibre-gl — explain local sprites and glyphs via file:// #338 — https://github.com/maplibre/flutter-maplibre-gl/pull/1011
-clickhouse-kafka-connect — convert DESIGN.md diagrams to text #712 — https://github.com/ClickHouse/clickhouse-kafka-connect/pull/826
-openaev — document openaev.agent-url — https://github.com/OpenAEV-Platform/openaev/pull/7811
-security — Document demo installer password checks vs REST API settings #4081 — https://github.com/opensearch-project/security/pull/6449
-docs — guide for single-arch Android APKs (shorebirdtech/shorebird#3402) — https://github.com/shorebirdtech/docs/pull/653
-flow — Mention ThemableMixin requirement on CssImport themeFor #19067 — https://github.com/vaadin/flow/pull/25548
-spring-cloud-zookeeper — Fix ACL authentication docs #239 — https://github.com/spring-cloud/spring-cloud-zookeeper/pull/460
-very_good_cli — resolve dart coverage package_config in pub workspaces — https://github.com/VeryGoodOpenSource/very_good_cli/pull/1689
-sqlite-jdbc — document default compiled SQLite extensions — https://github.com/xerial/sqlite-jdbc/pull/1465
-databuff — add alert rule configuration example #11 — https://github.com/databufflabs/databuff/pull/78
-EDDI — add Javadoc to config store interfaces #545 — https://github.com/labsai/EDDI/pull/740
-plantuml/plantuml — add native image build steps to BUILDING.md — https://github.com/plantuml/plantuml/pull/2877
-flow — Add usage notes and MDN links to HTML components #21749 — https://github.com/vaadin/flow/pull/25490
-FROST-Server — how to protect DatabaseStatus #93 — https://github.com/FraunhoferIOSB/FROST-Server/pull/2419
-kt.dart — document dartx for dart:core extensions #187 — https://github.com/passsy/kt.dart/pull/200
-droidVNC-NG — show default Max. reconnect tries #275 — https://github.com/bk138/droidVNC-NG/pull/391
-docs — Document OIDC_LOGIN_BUTTON_TEXT on the frontend — https://github.com/DependencyTrack/docs/pull/248
-cowrie/cowrie — accept grep -m max-count — https://github.com/cowrie/cowrie/pull/40594
-tracing — Remove Brave Zipkin dependency warning from reporters docs #509 — https://github.com/micrometer-metrics/tracing/pull/1547
-VulnerableApp — add Portuguese-BR README under Locale — https://github.com/SasanLabs/VulnerableApp/pull/787
-kv4p-ht — Add developer clone-and-build outline to the root README #445 — https://github.com/VanceVagell/kv4p-ht/pull/460
-pflag — Keep wrapping after an unbreakable usage word — https://github.com/spf13/pflag/pull/503
-spoon — cover CtPackage.setShadow #1818 — https://github.com/INRIA/spoon/pull/6888
-Essential-Commands — document nickname text styling #287 — https://github.com/John-Paul-R/Essential-Commands/pull/401
-PhotonVision/photonvision — add Python photonlib snippets and fix code tabs #1914 — https://github.com/PhotonVision/photonvision/pull/2599
-OpenNutriTracker — name every contact in What leaves your device #989 — https://github.com/simonoppowa/OpenNutriTracker/pull/1010
-webforj/webforj — static-import Mockito.mock #1571 — https://github.com/webforj/webforj/pull/1587
-plantuml/plantuml — Document missing Javadoc @param tags #2629 — https://github.com/plantuml/plantuml/pull/2850
-webforj/webforj — static-import Mockito.mock #1572 — https://github.com/webforj/webforj/pull/1586
-fdb-record-layer — document online index building — https://github.com/FoundationDB/fdb-record-layer/pull/4562
-git-machete-intellij-plugin — Rename *TestSuite test classes to *Test #1546 — https://github.com/VirtusLab/git-machete-intellij-plugin/pull/2355
-webforj/webforj — extract nested Page mock in DesktopNotificationTest #1573 — https://github.com/webforj/webforj/pull/1585
-flutter-permission-handler — clarify which Info.plist key to delete #1013 — https://github.com/Baseflow/flutter-permission-handler/pull/1560
-webforj/webforj — extract nested mocks in webforj-devtools #1574 — https://github.com/webforj/webforj/pull/1584
-webforj/webforj — extract nested mocks in foundation tests #1575 — https://github.com/webforj/webforj/pull/1583
-nexus — X oturumu, konuşma bağlamı ve hesap analizi geliştirildi — https://github.com/kalayciburak/nexus/pull/42
-git-machete-intellij-plugin — reuse frontend SVG icons in features.md #865 — https://github.com/VirtusLab/git-machete-intellij-plugin/pull/2354
-fdb-record-layer — Warn that setThreadsPerClientVersion needs an external client — https://github.com/FoundationDB/fdb-record-layer/pull/4560
-hiero-sdk-java — fix gossipped typo in TopicMessageSubmitTransaction — https://github.com/hiero-ledger/hiero-sdk-java/pull/2930
-webforj/webforj — extract nested SessionCookieConfig mock #1576 — https://github.com/webforj/webforj/pull/1582
-solrwayback — Extend Solr docs for separate installs, allowPaths, and collection-id... — https://github.com/netarchivesuite/solrwayback/pull/509
-webforj/webforj — extract nested WatchSession mocks #1577 — https://github.com/webforj/webforj/pull/1580
-quarkus-langchain4j — clarify Ollama enabled, integration, and logging — https://github.com/quarkiverse/quarkus-langchain4j/pull/2808
-FROST-Server — Install uuid-ossp in docker-compose for STRING/UUID ids #308 — https://github.com/FraunhoferIOSB/FROST-Server/pull/2418
-flow — Clarify Binder bind(String) does not add BeanValidator #19423 — https://github.com/vaadin/flow/pull/25471
-webforj/webforj — align DateTimeField and TimeField with minute-based format #1497 — https://github.com/webforj/webforj/pull/1499
-spoon — document SpoonObjectTableModel#scanFields #1876 — https://github.com/INRIA/spoon/pull/6881
-license-maven-plugin — Skip null dependency trail when excluding transitives #310 — https://github.com/mojohaus/license-maven-plugin/pull/739
-slf4j — Pin fluent API caller method name in CallerInfoTest — https://github.com/qos-ch/slf4j/pull/488
-flow — document ComponentEvent.getSource as the listener component #19850 — https://github.com/vaadin/flow/pull/25449
-NullAway — Write the full encoded byte array when serializing TSV/XML rows #1788 — https://github.com/uber/NullAway/pull/1798
-pf4j/pf4j — Document PluginManager.getExtensions instantiation #293 — https://github.com/pf4j/pf4j/pull/681
-flow — Clarify Menu javadoc so Hilla is a secondary note #21242 — https://github.com/vaadin/flow/pull/25442
-fdb-record-layer — Document SQL support in the FAQ — https://github.com/FoundationDB/fdb-record-layer/pull/4546
-snowstorm — add UK Edition loading tips #651 — https://github.com/IHTSDO/snowstorm/pull/724
-databuff — add Python OTLP integration quick-start guide #27 — https://github.com/databufflabs/databuff/pull/75
-subversion-plugin — Document that included/excluded region regexes match the full path #1431 — https://github.com/jenkinsci/subversion-plugin/pull/1597
-nexus — empty window is not a selector miss — https://github.com/kalayciburak/nexus/pull/4
-flow — Improve AppShellConfigurator annotation error details (vaadin/hilla#231) — https://github.com/vaadin/flow/pull/25390
-TornadoVM — add class-level Javadoc to examples #35 — https://github.com/beehive-lab/TornadoVM/pull/1060
-camel-quarkus — Document Twitter native locale requirements #2564 — https://github.com/apache/camel-quarkus/pull/9081
-valkey-glide — move protobuf encode/decode tests to internals #3947 — https://github.com/valkey-io/valkey-glide/pull/6970
-NullAway — Document MethodRef overload signatures in the sample library model #1016 — https://github.com/uber/NullAway/pull/1779
-cucumber-expressions — Add a README to the .NET NuGet package #312 — https://github.com/cucumber/cucumber-expressions/pull/456
-Linthra — add AppStream metainfo for software centres #435 — https://github.com/TheZupZup/Linthra/pull/541
-a2a-java — link Javadoc from the README #287 — https://github.com/a2aproject/a2a-java/pull/1118
-openrouteservice — document csv extra info #1974 — https://github.com/GIScience/openrouteservice/pull/2394
-serverpod_docs — Add Google and Apple IDP admin operations pages — https://github.com/serverpod/serverpod_docs/pull/770
-frankframework/frankframework — Document metrics export options in AppConstants — https://github.com/frankframework/frankframework/pull/11526
-flutter_file_picker — Relax file_picker_linux dbus to ^0.7.13 — https://github.com/vicajilau/flutter_file_picker/pull/2133
-sqlite-jdbc — support automatic_index and cache_spill pragmas — https://github.com/xerial/sqlite-jdbc/pull/1460
-philter — Fix curl Content-Type header in filter policies docs #91 — https://github.com/philterd/philter/pull/92
-lsp4ij — sample for registering a custom LSP client command #553 — https://github.com/redhat-developer/lsp4ij/pull/1658
-lsp4ij — update rust-analyzer semantic tokens section #1302 — https://github.com/redhat-developer/lsp4ij/pull/1655
-smooth_sheets — add a README link to navigator_resizable — https://github.com/fujidaiti/smooth_sheets/pull/604
-maven-enforcer — Add tests for requireJavaVersion five-part JDK strings #980 — https://github.com/apache/maven-enforcer/pull/1019
-mdn/browser-compat-data — Mark api.HTMLAllCollection as deprecated — https://github.com/mdn/browser-compat-data/pull/30364
-spoon — add missing Javadoc tags to ProcessingManager #3923 — https://github.com/INRIA/spoon/pull/6874
-gctoolkit — Add class Javadoc for public event summary types #264 — https://github.com/microsoft/gctoolkit/pull/584
-conpot — set FakeSession.maxtimeout before pyghmi _initsession — https://github.com/mushorg/conpot/pull/624
-plantuml/plantuml — add how to update alphadoc #2420 — https://github.com/plantuml/plantuml/pull/2841
-pinot-docs — document broker FailureDetector #13502 — https://github.com/pinot-contrib/pinot-docs/pull/1019
-capacitor-plugins — keep datetime format default from rendering as a flag #157 — https://github.com/capawesome-team/capacitor-plugins/pull/1016
-maven-ear-plugin — Avoid NPE in isArtifactRegistered when module artifact is null #519 — https://github.com/apache/maven-ear-plugin/pull/549
-mc-image-helper — say when a mod page URL is given to install-curseforge #685 — https://github.com/itzg/mc-image-helper/pull/856
-maven-assembly-plugin — Drop the Maven 2.0 qualifier from the multimodule package-phase note... — https://github.com/apache/maven-assembly-plugin/pull/1371
-citrus — note that validation processors replace default validators — https://github.com/citrusframework/citrus/pull/1718
-maven-invoker-plugin — Document how to use a JVM debugger with invoker ITs #708 — https://github.com/apache/maven-invoker-plugin/pull/750
-maven-jar-plugin — Document that skipIfEmpty wins over forceCreation — https://github.com/apache/maven-jar-plugin/pull/585
-melos — only report success when dart pub exits 0 — https://github.com/invertase/melos/pull/1061
-maven-surefire — Fix #3303: distinguish JUnit 6 ParameterizedClass invocations — https://github.com/apache/maven-surefire/pull/3432
-maven-remote-resources-plugin — Fail clearly when configureLocator has no project POM #275 — https://github.com/apache/maven-remote-resources-plugin/pull/299
-jackson-databind — Document that CacheProvider must return new cache instances — https://github.com/FasterXML/jackson-databind/pull/6162
-lottie-flutter — avoid CanvasKit stack overflow on animated trim paths #411 — https://github.com/xvrh/lottie-flutter/pull/428
-maven-enforcer — RequireFilesExist should accept a file reached through — https://github.com/apache/maven-enforcer/pull/1011
-jsoup — Add Elements.before(Node) and after/prepend/append(Node) #953 — https://github.com/jhy/jsoup/pull/2567
-Feign — Skip bridge methods in contract parsing and map them for dispatch — https://github.com/OpenFeign/feign/pull/3517
-retrofit.dart — serialize FlutterCompute @Body via toJson — https://github.com/trevorwang/retrofit.dart/pull/929
-mdn/browser-compat-data — Add css.types.color.from_currentcolor for relative color origin — https://github.com/mdn/browser-compat-data/pull/30240
-form_builder_extra_fields — add a visual example gallery for extra fields #21 — https://github.com/flutter-form-builder-ecosystem/form_builder_extra_fields/pull/155
-flutter_file_picker — Relax file_picker_linux dbus to ^0.7.13 — https://github.com/miguelpruivo/flutter_file_picker/pull/2133
-melos — honor PUB_CACHE when generating IDE files — https://github.com/invertase/melos/pull/1059
-content — Remove incorrect private+no-store guidance from HTTP caching guide — https://github.com/mdn/content/pull/45094
-retrofit.dart — detect generated `toJson` on Freezed models — https://github.com/trevorwang/retrofit.dart/pull/927
-mdn/browser-compat-data — `VideoFrame.copyTo.format_property` — https://github.com/mdn/browser-compat-data/pull/30217
-Lithos UI — Toggle coverage for #124 — https://github.com/lithosui/Lithos_UI/pull/159
-freeCodeCamp — stray article in Toggle Text App — https://github.com/freeCodeCamp/freeCodeCamp/pull/69486
+schultek/dart_mappable#353  document implements and mixins for polymorphism #251
+DIGI-UW/OpenELIS-Global-2#4390  Document backend test patterns
+Decathlon/tzatziki#901  Handle Kafka tombstone records in topic assertions #564
+apache/sedona#3392  [GH-1328] Add Open Graph and Twitter Card meta tags
+soot-oss/SootUp#1764  compile example input with javac -g #915
+eclipse-hawkbit/hawkbit#3341  document DDI controller attribute length limits #1083
+magefree/mage#16072  Fix NPE when creature type choice is missing #14392
+eclipse-rdf4j/rdf4j#6002  document gzip uploads on the Workbench add page
+apache/sedona#3385  [GH-2426] Add a branded documentation 404 page
+line/armeria#6935  Document the OAuth 2.0 client #5636
+xerial/sqlite-jdbc#1469  fill documentation gaps
+jenkinsci/github-checks-plugin#544  Document unique GitHub check names for monorepo jobs #275
+kalayciburak/nexus#98  Jev partileri arasındaki gereksiz bekleme kaldırıldı
+kalayciburak/nexus#97  Jev kuyruk kontrolleri ve belirsiz konu yönlendirmesi
+kalayciburak/nexus#96  ortak konu sınıfları ve güvenli eski başlık eşlemeleri
+kalayciburak/nexus#95  jev-key ile otomatik pilot desteği eklendi
+slovensko-digital/autogram#714  Fix --url usage example in printUsage #563
+FasterXML/jackson-modules-java8#390  Document implicit UTC vs ZonedDateTime serialization #303
+jlawyerorg/j-lawyer-documentation#6  Document Backupmanager console start with versioned jar (jlawyerorg/j...
+kalayciburak/nexus#94  Jev açılış yapılandırması eklendi
+mybatis/spring-native#282  Add Spanish translation of the reference documentation #27
+kalayciburak/nexus#93  Jev ile ölçümlü kuyruk denemesi
+vladmihalcea/hypersistence-utils#867  Fix multidimensional array query parameter binding #436
+TheZupZup/Linthra#665  add Linux screen-reader smoke checklist
+emanuele-f/PCAPdroid#902  Recommend movecert for the Magisk system CA #249
+Apicurio/apicurio-registry#9947  Remove unchecked generic varargs warning in unionOf #8905
+buildfarm/buildfarm#2618  Document server cache max-entries sizing
+shorebirdtech/docs#675  document Shorebird with long-running Android background processes (sh...
+openhab/openhab-addons#21705  [hueemulation] Clarify untagged Items are still exposed by category
+apache/eventmesh-site#265  [ISSUE apache/eventmesh#4613] [Doc] Add Spring connector documentation
+imaNNeo/fl_chart#2118  Remove leftover axisTitleData from chart docs #1201
+Baseflow/flutter_cache_manager#518  Await store.putFile so cache info is persisted #492
+dart-lang/tools#2582  [pubspec_parse] Add README usage examples #1807
+openhab/openhab-addons#21582  [shelly] Add sidebar entries to documentation #21290
+openhab/openhab-addons#21579  [lutron] Add sidebar entries to documentation #21290
+openhab/openhab-addons#21578  [linky] Add sidebar entries to documentation #21290
+openhab/openhab-addons#21576  [unifi] Add sidebar entries to documentation #21290
+lyskouski/app-finance#648  add integration tests to the quality gates chapter [#260]
+eXist-db/exist#6666  [doc] Document recursive xmldb:create-collection() #3869
+frostwire/frostwire#1299  [android] Show disk-full error when a cloud download cannot be moved...
+openhab/openhab-addons#21533  [network] Align allowSystemPings docs with MainUI #20128
+apache/gravitino#12706  [#8309] docs: replace deprecated apt-key in how-to-build.md
+pmd/pmd#6981  [doc] Fix #2527: restore CPD tiling article link
+apache/logging-log4j2#4252  Honor spring.cloud.config.watch.enabled on Log4j2EventListener
+remkop/picocli#2529  [doc] Drop the dead hawkeye example
+apache/maven-deploy-plugin#690  [MDEPLOY-315] Clarify deploy without a local distributionManagement
+pmd/pmd#6972  [java] Fix #6965: AbstractClassWithoutAnyMethod false positive on der...
+apache/eventmesh-site#262  [ISSUE apache/eventmesh#4614] [Doc] Add Pulsar connector documentation
+apache/eventmesh-site#261  [ISSUE apache/eventmesh#4615] [Doc] Add Prometheus connector document...
+apache/gravitino#13046  [#13041] fix(server): Add @ResponseMetered to JobOperations#cancelJob
+apache/eventmesh-site#259  [ISSUE apache/eventmesh#4651] [Doc] Add WeChat connector documentation
+openhab/openhab-addons#21611  [velbus] Show Thing properties in the full example #15896
+openrocket/openrocket#3310  [#2813] Clarify git workflow, atomic commits, and GPG in CONTRIBUTING
+openhab/openhab-addons#21603  [dmx] Document Color and Tunable White things #21085
+openhab/openhab-addons#21594  [tesla] Link README to official Fleet API docs #15759
+openhab/openhab-addons#21590  [smartthings] Add sidebar entries to documentation #21290
+shorebirdtech/docs#674  document Windows MSIX from a Shorebird release (shorebirdtech/shorebi...
+kroxylicious/kroxylicious#4800  use clusterDefinitions instead of targetCluster #4277
+ndsev/zserio#732  add community links to the README
+webforj/webforj#1588  use assertDoesNotThrow in component tests #1570
+hiero-ledger/hiero-sdk-java#2948  fix forMirrorNetwork javadoc param order
+kroxylicious/kroxylicious#4891  accept bootstrapServerSelection on clusterDefinitions #4840
+kalayciburak/nexus#92  Pusula backend modülleri tek paket altında toplandı
+google/googleapis.dart#759  update googleapis_auth README for current Cloud Console #278
+jvondermarck/dinosaur-exploder#487  return defaults after repairing malformed settings
+kalayciburak/nexus#91  X girişi: sunucuda güvenli tarayıcı desteği
+appium/java-client#2442  clarify fingerPrint id is enrolled emulator id
+PlaytikaOSS/testcontainers-spring-boot#3275  compare this project with official Testcontainers #1224
+kalayciburak/nexus#85  hekim ve kurum değerlendirme modülü
+jenkinsci/github-checks-plugin#539  Document which commit a GitHub check is published against #333
+apache/pinot#19451  add RELEASE_POLICY.md #11642
+vaadin/flow#25606  note refreshAll after TreeData mutations #19327
+maplibre/flutter-maplibre-gl#1011  explain local sprites and glyphs via file:// #338
+ClickHouse/clickhouse-kafka-connect#826  convert DESIGN.md diagrams to text #712
+OpenAEV-Platform/openaev#7811  document openaev.agent-url
+opensearch-project/security#6449  Document demo installer password checks vs REST API settings #4081
+shorebirdtech/docs#653  guide for single-arch Android APKs (shorebirdtech/shorebird#3402)
+vaadin/flow#25548  Mention ThemableMixin requirement on CssImport themeFor #19067
+spring-cloud/spring-cloud-zookeeper#460  Fix ACL authentication docs #239
+VeryGoodOpenSource/very_good_cli#1689  resolve dart coverage package_config in pub workspaces
+xerial/sqlite-jdbc#1465  document default compiled SQLite extensions
+databufflabs/databuff#78  add alert rule configuration example #11
+labsai/EDDI#740  add Javadoc to config store interfaces #545
+plantuml/plantuml#2877  add native image build steps to BUILDING.md
+vaadin/flow#25490  Add usage notes and MDN links to HTML components #21749
+FraunhoferIOSB/FROST-Server#2419  how to protect DatabaseStatus #93
+passsy/kt.dart#200  document dartx for dart:core extensions #187
+bk138/droidVNC-NG#391  show default Max. reconnect tries #275
+DependencyTrack/docs#248  Document OIDC_LOGIN_BUTTON_TEXT on the frontend
+cowrie/cowrie#40594  accept grep -m max-count
+micrometer-metrics/tracing#1547  Remove Brave Zipkin dependency warning from reporters docs #509
+SasanLabs/VulnerableApp#787  add Portuguese-BR README under Locale
+VanceVagell/kv4p-ht#460  Add developer clone-and-build outline to the root README #445
+spf13/pflag#503  Keep wrapping after an unbreakable usage word
+INRIA/spoon#6888  cover CtPackage.setShadow #1818
+John-Paul-R/Essential-Commands#401  document nickname text styling #287
+PhotonVision/photonvision#2599  add Python photonlib snippets and fix code tabs #1914
+simonoppowa/OpenNutriTracker#1010  name every contact in What leaves your device #989
+webforj/webforj#1587  static-import Mockito.mock #1571
+plantuml/plantuml#2850  Document missing Javadoc @param tags #2629
+webforj/webforj#1586  static-import Mockito.mock #1572
+FoundationDB/fdb-record-layer#4562  document online index building
+VirtusLab/git-machete-intellij-plugin#2355  Rename *TestSuite test classes to *Test #1546
+webforj/webforj#1585  extract nested Page mock in DesktopNotificationTest #1573
+Baseflow/flutter-permission-handler#1560  clarify which Info.plist key to delete #1013
+webforj/webforj#1584  extract nested mocks in webforj-devtools #1574
+webforj/webforj#1583  extract nested mocks in foundation tests #1575
+kalayciburak/nexus#42  X oturumu, konuşma bağlamı ve hesap analizi geliştirildi
+VirtusLab/git-machete-intellij-plugin#2354  reuse frontend SVG icons in features.md #865
+FoundationDB/fdb-record-layer#4560  Warn that setThreadsPerClientVersion needs an external client
+hiero-ledger/hiero-sdk-java#2930  fix gossipped typo in TopicMessageSubmitTransaction
+webforj/webforj#1582  extract nested SessionCookieConfig mock #1576
+netarchivesuite/solrwayback#509  Extend Solr docs for separate installs, allowPaths, and collection-id...
+webforj/webforj#1580  extract nested WatchSession mocks #1577
+quarkiverse/quarkus-langchain4j#2808  clarify Ollama enabled, integration, and logging
+FraunhoferIOSB/FROST-Server#2418  Install uuid-ossp in docker-compose for STRING/UUID ids #308
+vaadin/flow#25471  Clarify Binder bind(String) does not add BeanValidator #19423
+webforj/webforj#1499  align DateTimeField and TimeField with minute-based format #1497
+INRIA/spoon#6881  document SpoonObjectTableModel#scanFields #1876
+mojohaus/license-maven-plugin#739  Skip null dependency trail when excluding transitives #310
+qos-ch/slf4j#488  Pin fluent API caller method name in CallerInfoTest
+vaadin/flow#25449  document ComponentEvent.getSource as the listener component #19850
+uber/NullAway#1798  Write the full encoded byte array when serializing TSV/XML rows #1788
+pf4j/pf4j#681  Document PluginManager.getExtensions instantiation #293
+vaadin/flow#25442  Clarify Menu javadoc so Hilla is a secondary note #21242
+FoundationDB/fdb-record-layer#4546  Document SQL support in the FAQ
+IHTSDO/snowstorm#724  add UK Edition loading tips #651
+databufflabs/databuff#75  add Python OTLP integration quick-start guide #27
+jenkinsci/subversion-plugin#1597  Document that included/excluded region regexes match the full path #1431
+kalayciburak/nexus#4  empty window is not a selector miss
+vaadin/flow#25390  Improve AppShellConfigurator annotation error details (vaadin/hilla#231)
+beehive-lab/TornadoVM#1060  add class-level Javadoc to examples #35
+apache/camel-quarkus#9081  Document Twitter native locale requirements #2564
+valkey-io/valkey-glide#6970  move protobuf encode/decode tests to internals #3947
+uber/NullAway#1779  Document MethodRef overload signatures in the sample library model #1016
+cucumber/cucumber-expressions#456  Add a README to the .NET NuGet package #312
+TheZupZup/Linthra#541  add AppStream metainfo for software centres #435
+a2aproject/a2a-java#1118  link Javadoc from the README #287
+GIScience/openrouteservice#2394  document csv extra info #1974
+serverpod/serverpod_docs#770  Add Google and Apple IDP admin operations pages
+frankframework/frankframework#11526  Document metrics export options in AppConstants
+vicajilau/flutter_file_picker#2133  Relax file_picker_linux dbus to ^0.7.13
+xerial/sqlite-jdbc#1460  support automatic_index and cache_spill pragmas
+philterd/philter#92  Fix curl Content-Type header in filter policies docs #91
+redhat-developer/lsp4ij#1658  sample for registering a custom LSP client command #553
+redhat-developer/lsp4ij#1655  update rust-analyzer semantic tokens section #1302
+fujidaiti/smooth_sheets#604  add a README link to navigator_resizable
+apache/maven-enforcer#1019  Add tests for requireJavaVersion five-part JDK strings #980
+mdn/browser-compat-data#30364  Mark api.HTMLAllCollection as deprecated
+INRIA/spoon#6874  add missing Javadoc tags to ProcessingManager #3923
+microsoft/gctoolkit#584  Add class Javadoc for public event summary types #264
+mushorg/conpot#624  set FakeSession.maxtimeout before pyghmi _initsession
+plantuml/plantuml#2841  add how to update alphadoc #2420
+pinot-contrib/pinot-docs#1019  document broker FailureDetector #13502
+capawesome-team/capacitor-plugins#1016  keep datetime format default from rendering as a flag #157
+apache/maven-ear-plugin#549  Avoid NPE in isArtifactRegistered when module artifact is null #519
+itzg/mc-image-helper#856  say when a mod page URL is given to install-curseforge #685
+apache/maven-assembly-plugin#1371  Drop the Maven 2.0 qualifier from the multimodule package-phase note...
+citrusframework/citrus#1718  note that validation processors replace default validators
+apache/maven-invoker-plugin#750  Document how to use a JVM debugger with invoker ITs #708
+apache/maven-jar-plugin#585  Document that skipIfEmpty wins over forceCreation
+invertase/melos#1061  only report success when dart pub exits 0
+apache/maven-surefire#3432  Fix #3303: distinguish JUnit 6 ParameterizedClass invocations
+apache/maven-remote-resources-plugin#299  Fail clearly when configureLocator has no project POM #275
+FasterXML/jackson-databind#6162  Document that CacheProvider must return new cache instances
+xvrh/lottie-flutter#428  avoid CanvasKit stack overflow on animated trim paths #411
+apache/maven-enforcer#1011  RequireFilesExist should accept a file reached through
+jhy/jsoup#2567  Add Elements.before(Node) and after/prepend/append(Node) #953
+OpenFeign/feign#3517  Skip bridge methods in contract parsing and map them for dispatch
+trevorwang/retrofit.dart#929  serialize FlutterCompute @Body via toJson
+mdn/browser-compat-data#30240  Add css.types.color.from_currentcolor for relative color origin
+flutter-form-builder-ecosystem/form_builder_extra_fields#155  add a visual example gallery for extra fields #21
+miguelpruivo/flutter_file_picker#2133  Relax file_picker_linux dbus to ^0.7.13
+invertase/melos#1059  honor PUB_CACHE when generating IDE files
+mdn/content#45094  Remove incorrect private+no-store guidance from HTTP caching guide
+trevorwang/retrofit.dart#927  detect generated `toJson` on Freezed models
+mdn/browser-compat-data#30217  `VideoFrame.copyTo.format_property`
+lithosui/Lithos_UI#159  Toggle coverage for #124
+freeCodeCamp/freeCodeCamp#69486  stray article in Toggle Text App
 ```
 
 <!-- oss-merged:end -->
@@ -323,100 +323,100 @@ freeCodeCamp — stray article in Toggle Text App — https://github.com/freeCod
 [Filter open pull requests on GitHub](https://github.com/pulls?q=is%3Apr+author%3AAzazelSensei+is%3Aopen)
 
 ```text
-bsl-language-server — Document PairingBrokenTransaction early rollback on the diagnostic pa... — https://github.com/1c-syntax/bsl-language-server/pull/4502
-aem-core-wcm-components — mention GitHub Discussions next to the mailing list — https://github.com/adobe/aem-core-wcm-components/pull/3092
-camel-kafka-connector — Fix #96: document running Camel Kafka Connector in Docker — https://github.com/apache/camel-kafka-connector/pull/1843
-camel-quarkus — Document Camel Quarkus build items #2900 — https://github.com/apache/camel-quarkus/pull/9101
-Apache Gravitino — [#12492] docs: document jdbc.options for PostgreSQL plan_cache_mode — https://github.com/apache/gravitino/pull/12721
-maven-acr-plugin — Document Main-Class in the Application Client FAQ #61 — https://github.com/apache/maven-acr-plugin/pull/151
-maven-ejb-plugin — Fail when the EJB source directory cannot be created #195 — https://github.com/apache/maven-ejb-plugin/pull/234
-maven-help-plugin — Do not let effective-pom encoding fall back to null — https://github.com/apache/maven-help-plugin/pull/422
-maven-shade-plugin — Write an empty relativePath on dependency-reduced-pom.xml — https://github.com/apache/maven-shade-plugin/pull/843
-polaris — expand GCS production configuration for sysadmins — https://github.com/apache/polaris/pull/5432
-seatunnel — [Fix][Zeta] Bound observability edge-override warning cache #12225 — https://github.com/apache/seatunnel/pull/12226
-docs — [amplify-libraries][Flutter] Document copyWithModelFieldValues for nu... — https://github.com/aws-amplify/docs/pull/8619
-oblivion — how to share the proxy on the LAN #217 — https://github.com/bepass-org/oblivion/pull/685
-mobile-app — show error widget when content fails to load #84 — https://github.com/CircuitVerse/mobile-app/pull/651
-recaf-site — add scripting examples for common reverse-engineering tasks (Col-E/Re... — https://github.com/Col-E/recaf-site/pull/2
-schema-registry — pretty-print schema JSON with jq — https://github.com/confluentinc/schema-registry/pull/4553
-aibolit — #696: replace huge Java fixtures with inline examples — https://github.com/cqfn/aibolit/pull/1372
-cucumber-expressions — Document Python usage in the package README #311 — https://github.com/cucumber/cucumber-expressions/pull/457
-native — [jnigen] Expose editable documentation on the visitor API #3496 — https://github.com/dart-lang/native/pull/3602
-deephaven-core — add Raises descriptions for autocomplete #6164 — https://github.com/deephaven/deephaven-core/pull/8441
-docs — Document default outbound hosts for firewalls (DependencyTrack/depend... — https://github.com/DependencyTrack/docs/pull/263
-DSpace/DSpace — Fix haveNA to honor additional handle prefixes #11449 — https://github.com/DSpace/DSpace/pull/13065
-ditto — Document PUT create for connections #1746 — https://github.com/eclipse-ditto/ditto/pull/2542
-glassfish — update obsolete HK2 APIs in add-on guide #25008 — https://github.com/eclipse-ee4j/glassfish/pull/26198
-jkube — clarify oc:build defaults to cluster S2I #1528 — https://github.com/eclipse-jkube/jkube/pull/3992
-apm-agent-java — Log an error when activating a nested transaction #850 — https://github.com/elastic/apm-agent-java/pull/4572
-esapi-java-legacy — Clean up obsolete ESAPI 1.4 comments in config files #474 — https://github.com/ESAPI/esapi-java-legacy/pull/918
-exist — [bugfix] Use the same FOAY0001 message for array lookup and array:get... — https://github.com/eXist-db/exist/pull/6750
-bloc — document testing initial events #4229 — https://github.com/felangel/bloc/pull/4873
-flowable-engine — replace removed potentialStarter query — https://github.com/flowable/flowable-engine/pull/4276
-devtools — Clarify Diff Snapshots Freed column is per class #8837 — https://github.com/flutter/devtools/pull/10002
-smooth_sheets — list real-world examples in the README #128 — https://github.com/fujidaiti/smooth_sheets/pull/609
-core-geonetwork — Docs / Schema plugins: point editor config to 3.x and 4.x pages #7774 — https://github.com/geonetwork/core-geonetwork/pull/9518
-gauge-java — Add gauge_javac_args so javac can emit debug symbols #188 — https://github.com/getgauge/gauge-java/pull/965
-openrouteservice — document fastisochrones preparation options — https://github.com/GIScience/openrouteservice/pull/2410
-grimmory-docs — Clarify Bookdrop NFS/SMB watch limits (grimmory#485) — https://github.com/grimmory-tools/grimmory-docs/pull/54
-aid-studio — Add public Provider integration guide #12 — https://github.com/gzxx-2025/aid-studio/pull/23
-hapi-fhir — add 2026 changelog section #5034 — https://github.com/hapifhir/hapi-fhir/pull/8406
-tuxguitar — Export beat text in MusicXML — https://github.com/helge17/tuxguitar/pull/1187
-hibernate-reactive — Add test for @NotFound annotation #1277 — https://github.com/hibernate/hibernate-reactive/pull/4154
-hivemq-mqtt-client — explain how to stop automatic reconnect #735 — https://github.com/hivemq/hivemq-mqtt-client/pull/849
-spoon — clarify meaning of element implicitness — https://github.com/INRIA/spoon/pull/6911
-rohd — add ExternalSystemVerilogModule example to user guide #568 — https://github.com/intel/rohd/pull/703
-rohd-hcl — add DataPortInterface usage example #192 — https://github.com/intel/rohd-hcl/pull/301
-concurrency — call Thread.isVirtual() directly in virtual TCK servlet #943 — https://github.com/jakartaee/concurrency/pull/944
-JanusGraph/janusgraph — duplicate-id errors show the transformed vertex id #3013 — https://github.com/JanusGraph/janusgraph/pull/4962
-Essential-Commands — clarify nickname style perms apply to the target #44 — https://github.com/John-Paul-R/Essential-Commands/pull/404
-build_verify — Add optional clean before expectBuildClean #22 — https://github.com/kevmoo/build_verify/pull/101
-kroxylicious/kroxylicious — document operator JSON logging #3631 — https://github.com/kroxylicious/kroxylicious/pull/4959
-fvm — use POSIX wrappers when rerouting flutter and dart #782 — https://github.com/leoafarias/fvm/pull/1075
-flutter-maplibre-gl — explain how to load a local mbtiles file #318 — https://github.com/maplibre/flutter-maplibre-gl/pull/1031
-injectable — Add constructorCallback to generated micro package init — https://github.com/Milad-Akarie/injectable/pull/551
-gtfs-validator — clarify feed and agency language codes use BCP 47 #1987 — https://github.com/MobilityData/gtfs-validator/pull/2193
-mobx.dart — document when and asyncWhen options #249 — https://github.com/mobxjs/mobx.dart/pull/1085
-Gym — document gym env prefetch CLI #2937 — https://github.com/NVIDIA-NeMo/Gym/pull/2954
-eo — #7988: name the missing map key in the error — https://github.com/objectionary/eo/pull/8012
-apache-kafka-connect-docker — scrape Connect JMX with Prometheus #65 — https://github.com/OneCricketeer/apache-kafka-connect-docker/pull/68
-openaev — improve OpenCTI connector setup steps — https://github.com/OpenAEV-Platform/openaev/pull/8014
-openHAB — [metrics] Fix dashboard.json link in README #10916 — https://github.com/openhab/openhab-addons/pull/21709
-engine — Point Administrator Help and homepage links at the docs site #181 — https://github.com/OpenIntegrationEngine/engine/pull/433
-openremote/openremote — Show client secret length on the interconnect form #1365 — https://github.com/openremote/openremote/pull/3256
-data-prepper — Document FGAC OpenSearch sink permissions #4194 — https://github.com/opensearch-project/data-prepper/pull/7149
-sql — add Calcite settings examples #4806 — https://github.com/opensearch-project/sql/pull/5795
-pf4j/pf4j — Document when PluginManager.unloadPlugin returns false #291 — https://github.com/pf4j/pf4j/pull/686
-sidekick — Show a warning when sidekick init would downgrade the CLI #163 — https://github.com/phntmxyz/sidekick/pull/286
-PMD — [java] ExhaustiveSwitchHasDefault: list missing cases in the violation — https://github.com/pmd/pmd/pull/6996
-powsybl-core — Reject null DataSource in Importers.importData — https://github.com/powsybl/powsybl-core/pull/4083
-pypowsybl — Add a user-guide page for the PowSyBl configuration file #284 — https://github.com/powsybl/pypowsybl/pull/1285
-nessie — CEL filters for commit log, entries, and references #5325 — https://github.com/projectnessie/nessie/pull/12946
-quarkus-langchain4j — distinguish document store from embedding store #1372 — https://github.com/quarkiverse/quarkus-langchain4j/pull/2811
-reactor-core — [doc] Align scan marble diagrams with initial value #4042 — https://github.com/reactor/reactor-core/pull/4386
-robolectric/robolectric — Include post stack traces when tests fail with unexecuted runnables #... — https://github.com/robolectric/robolectric/pull/11479
-rstudio/rstudio — debugSource error when keep.source is FALSE #12375 — https://github.com/rstudio/rstudio/pull/18686
-pgpverify-maven-plugin — NPE when ProjectDependencyGraph is null #488 — https://github.com/s4u/pgpverify-maven-plugin/pull/731
-flutter-quill — Fix crash when long-pressing text after removing a link #2271 — https://github.com/singerdmx/flutter-quill/pull/2766
-logger — add FileOutput date-based example #56 — https://github.com/SourceHorizon/logger/pull/118
-spring-cloud-config — Clarify Vault client vs server authentication #1580 — https://github.com/spring-cloud/spring-cloud-config/pull/3300
-spring-cloud-netflix — Document production ready endpoints #2048 — https://github.com/spring-cloud/spring-cloud-netflix/pull/4598
-tut-spring-security-and-angular-js — Add a mocked JWT test for the resource server #23 — https://github.com/spring-guides/tut-spring-security-and-angular-js/pull/590
-Spring AI — Normalize advisor observation contextual names — https://github.com/spring-projects/spring-ai/pull/6788
-StarRocks/starrocks — [Doc] Skip write-triggered auto-refresh for MVs that will not self-he... — https://github.com/StarRocks/starrocks/pull/78615
-testcontainers-java — document JNA tmpdir when /tmp is noexec — https://github.com/testcontainers/testcontainers-java/pull/12068
-klag — merge CLAUDE.md into AGENTS.md #107 — https://github.com/themoah/klag/pull/111
-trino-gateway — Replace deprecated MBeanExporter.unexportAll — https://github.com/trinodb/trino-gateway/pull/1248
-flow — Document that FeatureFlags.setEnabled writes the properties file #25567 — https://github.com/vaadin/flow/pull/25771
-flow-components — document TreeGrid.getDataProvider without list/lazy views (vaadin/flo... — https://github.com/vaadin/flow-components/pull/10029
-valkey-glide — fail session on unexpected cluster skips — https://github.com/valkey-io/valkey-glide/pull/7127
-vyuh_node_flow — layering panel example for node stacking #10 — https://github.com/vyuh-tech/vyuh_node_flow/pull/42
-xrpl4j — cover all TrustLine flags in AccountLinesResultJsonTests #621 — https://github.com/XRPLF/xrpl4j/pull/833
-lottie-flutter — note zip vs JSON load cost #208 — https://github.com/xvrh/lottie-flutter/pull/436
-yacy_search_server — Show git commit on Console Status and in the release README #466 — https://github.com/yacy/yacy_search_server/pull/822
-aiworkdeck — restructure docs/ for contributors #15 — https://github.com/zeweihan/aiworkdeck/pull/730
-graphql-flutter — cover custom websocket handshake headers #1026 — https://github.com/zino-hofmann/graphql-flutter/pull/1534
-meshcore-open — add web client and self-host notes to README #325 — https://github.com/zjs81/meshcore-open/pull/540
+1c-syntax/bsl-language-server#4502  Document PairingBrokenTransaction early rollback on the diagnostic pa...
+adobe/aem-core-wcm-components#3092  mention GitHub Discussions next to the mailing list
+apache/camel-kafka-connector#1843  Fix #96: document running Camel Kafka Connector in Docker
+apache/camel-quarkus#9101  Document Camel Quarkus build items #2900
+apache/gravitino#12721  [#12492] docs: document jdbc.options for PostgreSQL plan_cache_mode
+apache/maven-acr-plugin#151  Document Main-Class in the Application Client FAQ #61
+apache/maven-ejb-plugin#234  Fail when the EJB source directory cannot be created #195
+apache/maven-help-plugin#422  Do not let effective-pom encoding fall back to null
+apache/maven-shade-plugin#843  Write an empty relativePath on dependency-reduced-pom.xml
+apache/polaris#5432  expand GCS production configuration for sysadmins
+apache/seatunnel#12226  [Fix][Zeta] Bound observability edge-override warning cache #12225
+aws-amplify/docs#8619  [amplify-libraries][Flutter] Document copyWithModelFieldValues for nu...
+bepass-org/oblivion#685  how to share the proxy on the LAN #217
+CircuitVerse/mobile-app#651  show error widget when content fails to load #84
+Col-E/recaf-site#2  add scripting examples for common reverse-engineering tasks (Col-E/Re...
+confluentinc/schema-registry#4553  pretty-print schema JSON with jq
+cqfn/aibolit#1372  #696: replace huge Java fixtures with inline examples
+cucumber/cucumber-expressions#457  Document Python usage in the package README #311
+dart-lang/native#3602  [jnigen] Expose editable documentation on the visitor API #3496
+deephaven/deephaven-core#8441  add Raises descriptions for autocomplete #6164
+DependencyTrack/docs#263  Document default outbound hosts for firewalls (DependencyTrack/depend...
+DSpace/DSpace#13065  Fix haveNA to honor additional handle prefixes #11449
+eclipse-ditto/ditto#2542  Document PUT create for connections #1746
+eclipse-ee4j/glassfish#26198  update obsolete HK2 APIs in add-on guide #25008
+eclipse-jkube/jkube#3992  clarify oc:build defaults to cluster S2I #1528
+elastic/apm-agent-java#4572  Log an error when activating a nested transaction #850
+ESAPI/esapi-java-legacy#918  Clean up obsolete ESAPI 1.4 comments in config files #474
+eXist-db/exist#6750  [bugfix] Use the same FOAY0001 message for array lookup and array:get...
+felangel/bloc#4873  document testing initial events #4229
+flowable/flowable-engine#4276  replace removed potentialStarter query
+flutter/devtools#10002  Clarify Diff Snapshots Freed column is per class #8837
+fujidaiti/smooth_sheets#609  list real-world examples in the README #128
+geonetwork/core-geonetwork#9518  Docs / Schema plugins: point editor config to 3.x and 4.x pages #7774
+getgauge/gauge-java#965  Add gauge_javac_args so javac can emit debug symbols #188
+GIScience/openrouteservice#2410  document fastisochrones preparation options
+grimmory-tools/grimmory-docs#54  Clarify Bookdrop NFS/SMB watch limits (grimmory#485)
+gzxx-2025/aid-studio#23  Add public Provider integration guide #12
+hapifhir/hapi-fhir#8406  add 2026 changelog section #5034
+helge17/tuxguitar#1187  Export beat text in MusicXML
+hibernate/hibernate-reactive#4154  Add test for @NotFound annotation #1277
+hivemq/hivemq-mqtt-client#849  explain how to stop automatic reconnect #735
+INRIA/spoon#6911  clarify meaning of element implicitness
+intel/rohd#703  add ExternalSystemVerilogModule example to user guide #568
+intel/rohd-hcl#301  add DataPortInterface usage example #192
+jakartaee/concurrency#944  call Thread.isVirtual() directly in virtual TCK servlet #943
+JanusGraph/janusgraph#4962  duplicate-id errors show the transformed vertex id #3013
+John-Paul-R/Essential-Commands#404  clarify nickname style perms apply to the target #44
+kevmoo/build_verify#101  Add optional clean before expectBuildClean #22
+kroxylicious/kroxylicious#4959  document operator JSON logging #3631
+leoafarias/fvm#1075  use POSIX wrappers when rerouting flutter and dart #782
+maplibre/flutter-maplibre-gl#1031  explain how to load a local mbtiles file #318
+Milad-Akarie/injectable#551  Add constructorCallback to generated micro package init
+MobilityData/gtfs-validator#2193  clarify feed and agency language codes use BCP 47 #1987
+mobxjs/mobx.dart#1085  document when and asyncWhen options #249
+NVIDIA-NeMo/Gym#2954  document gym env prefetch CLI #2937
+objectionary/eo#8012  #7988: name the missing map key in the error
+OneCricketeer/apache-kafka-connect-docker#68  scrape Connect JMX with Prometheus #65
+OpenAEV-Platform/openaev#8014  improve OpenCTI connector setup steps
+openhab/openhab-addons#21709  [metrics] Fix dashboard.json link in README #10916
+OpenIntegrationEngine/engine#433  Point Administrator Help and homepage links at the docs site #181
+openremote/openremote#3256  Show client secret length on the interconnect form #1365
+opensearch-project/data-prepper#7149  Document FGAC OpenSearch sink permissions #4194
+opensearch-project/sql#5795  add Calcite settings examples #4806
+pf4j/pf4j#686  Document when PluginManager.unloadPlugin returns false #291
+phntmxyz/sidekick#286  Show a warning when sidekick init would downgrade the CLI #163
+pmd/pmd#6996  [java] ExhaustiveSwitchHasDefault: list missing cases in the violation
+powsybl/powsybl-core#4083  Reject null DataSource in Importers.importData
+powsybl/pypowsybl#1285  Add a user-guide page for the PowSyBl configuration file #284
+projectnessie/nessie#12946  CEL filters for commit log, entries, and references #5325
+quarkiverse/quarkus-langchain4j#2811  distinguish document store from embedding store #1372
+reactor/reactor-core#4386  [doc] Align scan marble diagrams with initial value #4042
+robolectric/robolectric#11479  Include post stack traces when tests fail with unexecuted runnables #...
+rstudio/rstudio#18686  debugSource error when keep.source is FALSE #12375
+s4u/pgpverify-maven-plugin#731  NPE when ProjectDependencyGraph is null #488
+singerdmx/flutter-quill#2766  Fix crash when long-pressing text after removing a link #2271
+SourceHorizon/logger#118  add FileOutput date-based example #56
+spring-cloud/spring-cloud-config#3300  Clarify Vault client vs server authentication #1580
+spring-cloud/spring-cloud-netflix#4598  Document production ready endpoints #2048
+spring-guides/tut-spring-security-and-angular-js#590  Add a mocked JWT test for the resource server #23
+spring-projects/spring-ai#6788  Normalize advisor observation contextual names
+StarRocks/starrocks#78615  [Doc] Skip write-triggered auto-refresh for MVs that will not self-he...
+testcontainers/testcontainers-java#12068  document JNA tmpdir when /tmp is noexec
+themoah/klag#111  merge CLAUDE.md into AGENTS.md #107
+trinodb/trino-gateway#1248  Replace deprecated MBeanExporter.unexportAll
+vaadin/flow#25771  Document that FeatureFlags.setEnabled writes the properties file #25567
+vaadin/flow-components#10029  document TreeGrid.getDataProvider without list/lazy views (vaadin/flo...
+valkey-io/valkey-glide#7127  fail session on unexpected cluster skips
+vyuh-tech/vyuh_node_flow#42  layering panel example for node stacking #10
+XRPLF/xrpl4j#833  cover all TrustLine flags in AccountLinesResultJsonTests #621
+xvrh/lottie-flutter#436  note zip vs JSON load cost #208
+yacy/yacy_search_server#822  Show git commit on Console Status and in the release README #466
+zeweihan/aiworkdeck#730  restructure docs/ for contributors #15
+zino-hofmann/graphql-flutter#1534  cover custom websocket handshake headers #1026
+zjs81/meshcore-open#540  add web client and self-host notes to README #325
 ```
 
 <!-- oss-open:end -->
